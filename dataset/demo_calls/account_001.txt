@@ -1,0 +1,24 @@
+Sales Rep: Thanks for taking the demo today. Can you tell me about your business?
+
+Customer: Sure. The company name is RapidFlow Plumbing. We provide plumbing repair,
+water heater installation, and drain cleaning services.
+
+Sales Rep: Where is your office located?
+
+Customer: Our office address is 214 Main Street, Austin Texas.
+
+Sales Rep: What are your business hours?
+
+Customer: We operate Monday to Friday from 9am to 5pm central time.
+
+Sales Rep: What counts as an emergency for your company?
+
+Customer: Burst pipes and major water leaks are emergencies.
+
+Sales Rep: What should happen when an emergency call comes in?
+
+Customer: Transfer the call immediately to the on-call technician.
+
+Sales Rep: And non emergency calls?
+
+Customer: Those can be scheduled during business hours with our office staff.

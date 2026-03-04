@@ -1,0 +1,23 @@
+Sales Rep: Please describe your company.
+
+Customer: Our business is SafeHome Security Systems.
+
+Sales Rep: What services do you provide?
+
+Customer: Home alarm installation, CCTV installation, and monitoring services.
+
+Sales Rep: Business hours?
+
+Customer: Monday through Friday from 9am to 6pm pacific time.
+
+Sales Rep: Office location?
+
+Customer: 98 Ocean Drive, San Diego California.
+
+Sales Rep: Emergency triggers?
+
+Customer: Alarm system failure or security breach.
+
+Sales Rep: Emergency routing?
+
+Customer: Transfer to security technician immediately.

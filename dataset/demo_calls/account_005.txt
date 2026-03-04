@@ -1,0 +1,24 @@
+Sales Rep: Tell me about your landscaping company.
+
+Customer: The company is GreenScape Landscaping.
+
+Sales Rep: Services?
+
+Customer: Lawn maintenance, irrigation system repair, tree trimming,
+and garden design.
+
+Sales Rep: Office address?
+
+Customer: 72 River Road, Denver Colorado.
+
+Sales Rep: Business hours?
+
+Customer: Monday through Friday 7am to 4pm mountain time.
+
+Sales Rep: Emergency situations?
+
+Customer: Broken irrigation causing flooding.
+
+Sales Rep: What should happen?
+
+Customer: Transfer call to field technician.

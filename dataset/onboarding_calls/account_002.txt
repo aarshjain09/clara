@@ -1,0 +1,11 @@
+Onboarding Rep: During onboarding we want to confirm your business hours.
+
+Customer: Our schedule has changed recently.
+
+Onboarding Rep: What are the new hours?
+
+Customer: We now operate 24 hours a day because we added a night shift.
+
+Onboarding Rep: Any emergency updates?
+
+Customer: Yes, electrical sparks should also be treated as emergencies.

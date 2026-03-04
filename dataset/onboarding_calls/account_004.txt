@@ -1,0 +1,11 @@
+Onboarding Rep: Are there any updates to your security service configuration?
+
+Customer: Yes, we want to add a new emergency trigger.
+
+Onboarding Rep: What is it?
+
+Customer: Camera system outages should be treated as emergencies.
+
+Onboarding Rep: Any routing changes?
+
+Customer: Emergency calls should first go to the monitoring center.

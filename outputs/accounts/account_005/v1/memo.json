@@ -1,0 +1,30 @@
+{
+  "account_id": "account_005",
+  "company_name": "The company is GreenScape Landscaping.",
+  "business_hours": {
+    "days": "",
+    "start": "",
+    "end": "",
+    "timezone": ""
+  },
+  "office_address": "Office address?",
+  "services_supported": [
+    "Sales Rep: Services?"
+  ],
+  "emergency_definition": [
+    "Sales Rep: Emergency situations?"
+  ],
+  "emergency_routing_rules": [
+    "Customer: Transfer call to field technician."
+  ],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": "",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [],
+  "notes": ""
+}

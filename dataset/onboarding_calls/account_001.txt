@@ -1,0 +1,11 @@
+Onboarding Rep: Let's review your configuration for RapidFlow Plumbing.
+
+Customer: Everything looks good, but we need to add a new emergency case.
+
+Onboarding Rep: What should be added?
+
+Customer: Gas leaks should also be considered emergencies.
+
+Onboarding Rep: Any routing updates?
+
+Customer: Yes, after-hours emergency calls should transfer directly to the technician mobile number instead of the office.

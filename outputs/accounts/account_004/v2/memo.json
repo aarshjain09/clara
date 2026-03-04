@@ -1,0 +1,32 @@
+{
+  "account_id": "account_004",
+  "company_name": "Please describe your company.",
+  "business_hours": {
+    "days": "",
+    "start": "",
+    "end": "",
+    "timezone": ""
+  },
+  "office_address": "",
+  "services_supported": [
+    "Sales Rep: What services do you provide?",
+    "Customer: Home alarm installation, CCTV installation, and monitoring services."
+  ],
+  "emergency_definition": [
+    "Sales Rep: Emergency triggers?",
+    "Sales Rep: Emergency routing?"
+  ],
+  "emergency_routing_rules": [
+    "Customer: Transfer to security technician immediately."
+  ],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": "",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [],
+  "notes": ""
+}

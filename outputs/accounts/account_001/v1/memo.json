@@ -1,0 +1,32 @@
+{
+  "account_id": "account_001",
+  "company_name": "What counts as an emergency for your company?",
+  "business_hours": {
+    "days": "",
+    "start": "",
+    "end": "",
+    "timezone": ""
+  },
+  "office_address": "Our office address is 214 Main Street, Austin Texas.",
+  "services_supported": [
+    "water heater installation, and drain cleaning services."
+  ],
+  "emergency_definition": [
+    "Sales Rep: What counts as an emergency for your company?",
+    "Sales Rep: What should happen when an emergency call comes in?",
+    "Sales Rep: And non emergency calls?"
+  ],
+  "emergency_routing_rules": [
+    "Customer: Transfer the call immediately to the on-call technician."
+  ],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": "",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [],
+  "notes": ""
+}

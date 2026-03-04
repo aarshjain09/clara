@@ -1,0 +1,24 @@
+Sales Rep: Let's talk about your company.
+
+Customer: Our company is BrightSpark Electrical Services.
+
+Sales Rep: What services do you offer?
+
+Customer: Electrical panel upgrades, wiring repairs, lighting installation,
+and generator installation.
+
+Sales Rep: What are your office hours?
+
+Customer: Monday through Saturday 8am to 6pm eastern time.
+
+Sales Rep: What is considered an emergency?
+
+Customer: Electrical outages and burning smells from outlets.
+
+Sales Rep: How should emergency calls be handled?
+
+Customer: Transfer the call to the emergency electrician on duty.
+
+Sales Rep: Office location?
+
+Customer: 410 Market Street, Orlando Florida.

@@ -1,0 +1,11 @@
+Onboarding Rep: Let's review your HVAC emergency conditions.
+
+Customer: We want to update that.
+
+Onboarding Rep: What should be considered an emergency?
+
+Customer: Complete cooling failure during extreme heat warnings should be treated as an emergency.
+
+Onboarding Rep: Any routing changes?
+
+Customer: Yes, after-hours emergencies should go to the senior technician.
